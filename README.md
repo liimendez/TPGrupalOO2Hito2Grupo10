@@ -181,6 +181,10 @@ A continuación se detallan los casos de uso adicionales desarrollados por cada 
 
 ### Santiago sosa - @santisosa -gh
 
+| Controller | Endpoint | Método | Descripción | Pull Request |
+|---|---|---|---|---|
+| PlatosApiController | /api/v1/responsables/platos?id&unidadVentaId&nombre&precioMax&soloConStock | GET | Lista y filtra platos por 5 parámetros opcionales (`200`, `400` parámetros inválidos, `404` unidad/plato inexistente o sin relación) | [PR #34](https://github.com/liimendez/TPGrupalOO2Hito2Grupo10/pull/34) |
+| PlatosApiController | /api/v1/responsables/platos | POST | Alta de plato (`null` por defecto o `>= 0`) y control de duplicados por unidad (`201`, `400` datos inválidos, `404` unidad inexistente) | [PR #34](https://github.com/liimendez/TPGrupalOO2Hito2Grupo10/pull/34) |
 
 **Cómo probar:** Levantar con `mvnw.cmd spring-boot:run` y abrir `http://localhost:8080/swagger-ui.html`
 
